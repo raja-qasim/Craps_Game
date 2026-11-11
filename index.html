@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucky Roll - Dice Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="dice_six.png">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Top bar with logo and link to the instructions page -->
+  <header class="top-bar">
+    <div class="logo">
+      <img src="dice_six.png" alt="" class="logo-img">
+      <span>Lucky Roll</span>
+    </div>
+    <a href="about.html" class="nav-link">How to Play</a>
+  </header>
+
+  <main class="container">
+    <h1>Lucky Roll</h1>
+    <p class="subtitle">A simple two-dice Craps game. Press Play Game to start.</p>
+
+    <!-- The two dice -->
+    <section class="dice-area" id="diceArea">
+      <img src="Blank_image.jpg" alt="First die (blank)" id="die1" class="die">
+      <img src="Blank_image.jpg" alt="Second die (blank)" id="die2" class="die">
+    </section>
+
+    <!-- Game information -->
+    <section class="info-grid">
+      <div class="info-box">
+        <span class="label">Point</span>
+        <span class="value" id="point">-</span>
+      </div>
+      <div class="info-box">
+        <span class="label">Last Roll</span>
+        <span class="value" id="lastTotal">-</span>
+      </div>
+      <div class="info-box">
+        <span class="label">Rolls</span>
+        <span class="value" id="rollCount">0</span>
+      </div>
+      <div class="info-box">
+        <span class="label">Status</span>
+        <span class="value" id="status">Not started</span>
+      </div>
+    </section>
+
+    <!-- Message shown to the player -->
+    <p class="message" id="message">Click Play Game to begin.</p>
+
+    <div class="buttons">
+      <button type="button" id="playBtn" class="btn btn-green">Play Game</button>
+      <button type="button" id="rollBtn" class="btn btn-dark" disabled>Roll Dice</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Lucky Roll. All Rights Reserved.</p>
+  </footer>
+
+  <audio id="rollSound" src="sound/dice-roll.mp3" preload="auto"></audio>
+
+</body>
+</html>
