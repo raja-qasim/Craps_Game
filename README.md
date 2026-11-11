@@ -64,7 +64,7 @@ The same rules are explained on the How to Play page inside the game.
 2. Open the folder.
 3. Double-click `index.html` to open the game in your browser.
 
-You can also open the folder in VS Code and use the **Live Server** extension. Keep all the files and the `sound` folder together, or the images and sound will not load.
+You can also open the folder in VS Code and use the **Live Server** extension. Keep all the files and the `sound` folder together, otherwise the images and sound will not load.
 
 ## What I Learned
 
