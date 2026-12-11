@@ -25,6 +25,12 @@ While building it for the course, I practiced writing clean code, using comments
 - A separate How to Play page
 - Responsive layout for phones, tablets, laptops and large screens
 - Footer and a dice icon in the browser tab
+- ## Game Features
+
+- Interactive Craps dice game.
+- Random dice rolling.
+- Simple and user-friendly interface.
+- Score tracking.
 
 ## How to Play
 
